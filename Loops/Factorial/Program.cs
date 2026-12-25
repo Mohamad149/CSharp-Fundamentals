@@ -9,7 +9,7 @@ if(!int .TryParse(Console.ReadLine() ,out int n) || n < 0)
 long factorial = 1;
 for(int i =2; i <= n; i++)
 {
-    factorial += i;
+    factorial *= i;
 }
 
 Console.WriteLine(n + "!= " +  factorial);
